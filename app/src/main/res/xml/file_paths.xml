@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- the "receipts" folder inside the app's cache -->
+    <cache-path name="receipts" path="receipts/" />
+</paths>

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "37803734593",
+    "project_id": "somo1-a45dc",
+    "storage_bucket": "somo1-a45dc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:37803734593:android:7d9a2a7f1c4f0d21e678c0",
+        "android_client_info": {
+          "package_name": "com.example.somo1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyClcuvpXOJlUtOHXbWW0vK2QGs2BBhjm5w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
